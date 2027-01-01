@@ -58,6 +58,7 @@
 - [AmCham China](https://amchamchina.org) - American Chamber of Commerce in China. Annual business climate survey.
 - [European Chamber of Commerce in China](https://europeanchamber.com.cn) - Annual position paper on regulatory environment for foreign companies.
 - [China Briefing (KPMG)](https://home.kpmg/cn) - Market entry and regulatory reports from Big Four.
+- [Guangdong Local](https://business.guangdonglocal.com/) - Guangzhou team offering on-the-ground business support in Guangdong for overseas companies: meetings, supplier follow-ups and factory visits, plus sourcing and fulfillment.
 
 ---
 
